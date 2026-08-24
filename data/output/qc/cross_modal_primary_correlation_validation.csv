@@ -1,0 +1,11 @@
+check,observed,expected,passed
+expected_number_of_correlations,16.0,16,True
+unique_pair_ids,16.0,16,True
+expected_sample_size_for_every_pair,28.0,28,True
+all_correlations_estimated,16.0,16,True
+finite_spearman_coefficients,16.0,16,True
+rho_within_valid_range,16.0,16,True
+finite_nominal_p_values,16.0,16,True
+finite_fdr_p_values,16.0,16,True
+bootstrap_ci_available_for_every_pair,16.0,16,True
+minimum_bootstrap_success_rate,1.0,>= 0.99,True

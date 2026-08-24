@@ -1,0 +1,8 @@
+measure,n_nonmissing,n_unique_values,standard_deviation,sufficient_variability
+accuracy,28,28,0.11690040677848137,True
+mean_go_rt,28,28,85.04544921286563,True
+d_prime,28,28,0.5187195279315184,True
+N2_NoGo_minus_Go,28,28,1.2177005234670452e-06,True
+P3_NoGo_minus_Go,28,28,9.55939784623211e-07,True
+preSMA_effect_size,28,28,0.06686971459538972,True
+rIFG_effect_size,28,28,0.06016135307319191,True

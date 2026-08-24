@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+
+message: >
+  If you use this repository or build upon its analytical workflow,
+  please cite it using the metadata below.
+
+title: >
+  Measurement Heterogeneity Across Behavioral, ERP, and Task-fMRI Measures:
+  Implications for Multimodal Individual-Differences Research
+
+type: software
+
+version: 1.0.0
+
+authors:
+  - name: Anonymous Author
+
+abstract: >
+  A reproducible open-science repository supporting a measurement-focused
+  analysis of behavioral, ERP, and task-fMRI measures acquired from the same
+  participants performing a repeated Go/NoGo task. The repository evaluates
+  group-level experimental effects, participant-level reliability, and
+  cross-modal associations as distinct but complementary sources of evidence.
+  Primary reliability is estimated across behavioral, EEG, and fMRI measures
+  using a common restricted maximum-likelihood (REML) variance-component
+  framework, with bootstrap and leave-one-subject-out sensitivity analyses.
+  The repository provides validated analytical inputs, reproducible Jupyter
+  notebooks, derived statistical outputs, figures, quality-control materials,
+  and documentation supporting transparent and reproducible multimodal
+  individual-differences research.
+
+keywords:
+  - behavioral neuroscience
+  - cognitive neuroscience
+  - EEG
+  - ERP
+  - fMRI
+  - task fMRI
+  - multimodal neuroscience
+  - measurement reliability
+  - individual differences
+  - cross-modal associations
+  - restricted maximum likelihood
+  - reproducible research
+  - open science
+
+license: MIT

@@ -1,0 +1,11 @@
+check,observed,expected,passed
+expected_number_of_rows,16,16,True
+unique_pair_orders,16,16,True
+complete_pair_order_sequence,16,16,True
+duplicate_measure_pairs,0,0,True
+missing_observed_correlations,0,0,True
+missing_fdr_p_values,0,0,True
+eligible_pairs_with_disattenuated_estimates,6,6,True
+ineligible_pairs_without_disattenuated_estimates,0,0,True
+boundary_pairs_without_disattenuated_estimates,0,0,True
+fdr_flag_matches_p_value,0,0,True

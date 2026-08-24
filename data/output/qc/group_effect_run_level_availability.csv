@@ -1,0 +1,13 @@
+modality,effect,effect_label,run,n_observations,n_participants
+EEG,N2_NoGo_minus_Go,N2 NoGo − Go,1,28,28
+EEG,N2_NoGo_minus_Go,N2 NoGo − Go,2,28,28
+EEG,N2_NoGo_minus_Go,N2 NoGo − Go,3,27,27
+EEG,P3_NoGo_minus_Go,P3 NoGo − Go,1,28,28
+EEG,P3_NoGo_minus_Go,P3 NoGo − Go,2,28,28
+EEG,P3_NoGo_minus_Go,P3 NoGo − Go,3,27,27
+fMRI,preSMA_effect_size,preSMA NoGo − Go,1,27,27
+fMRI,preSMA_effect_size,preSMA NoGo − Go,2,28,28
+fMRI,preSMA_effect_size,preSMA NoGo − Go,3,28,28
+fMRI,rIFG_effect_size,rIFG NoGo − Go,1,27,27
+fMRI,rIFG_effect_size,rIFG NoGo − Go,2,28,28
+fMRI,rIFG_effect_size,rIFG NoGo − Go,3,28,28

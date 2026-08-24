@@ -1,0 +1,7 @@
+dataset,relative_path,exists,size_bytes
+behavior_trials,data/input/beh_clean.csv,True,4580006
+eeg_run_level,data/input/eeg_run_level_components.csv,True,12291
+fmri_run_level,data/input/fmri_run_level_roi.csv,True,75485
+behavior_participant,data/input/behavior_participant_summary.csv,True,1821
+eeg_participant,data/input/eeg_participant_summary.csv,True,4105
+fmri_participant,data/input/fmri_participant_summary.csv,True,1364

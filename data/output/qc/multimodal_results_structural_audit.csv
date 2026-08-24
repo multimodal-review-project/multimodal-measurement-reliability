@@ -1,0 +1,22 @@
+dataset,check,observed,expected,passed
+behavior_participant,participant_rows,28,28,True
+behavior_participant,unique_participants,28,28,True
+behavior_participant,duplicate_subjects,0,0,True
+behavior_participant,nonfinite_primary_values,0,0,True
+eeg_run,available_rows,83,83,True
+eeg_run,unique_participants,28,28,True
+eeg_run,duplicate_subject_run_keys,0,0,True
+eeg_run,valid_run_labels,"[1, 2, 3]","[1, 2, 3]",True
+eeg_run,missing_participant_runs,1,1,True
+eeg_run,nonfinite_primary_values,0,0,True
+eeg_run,N2_difference_consistency,8.470329472543003e-22,<= 1e-10,True
+eeg_run,P3_difference_consistency,8.470329472543003e-22,<= 1e-10,True
+fmri_run,expected_subject_run_rows,84,84,True
+fmri_run,unique_participants,28,28,True
+fmri_run,duplicate_subject_run_keys,0,0,True
+fmri_run,primary_included_runs,83,83,True
+fmri_run,missing_primary_runs,1,1,True
+fmri_run_long,primary_roi_rows,166,166,True
+fmri_run_long,roi_labels,"['preSMA', 'rIFG']","['preSMA', 'rIFG']",True
+fmri_run_long,duplicate_subject_run_roi_keys,0,0,True
+fmri_run_long,nonfinite_primary_effect_sizes,0,0,True

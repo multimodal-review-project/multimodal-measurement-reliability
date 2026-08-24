@@ -1,0 +1,8 @@
+Modality,Measure,Single run (95% CI),Three-run average (95% CI),Boundary solution
+Behavior,Accuracy,".955 [.854, .979]",".985 [.946, .993]",No
+Behavior,Mean Go RT,".812 [.636, .922]",".928 [.840, .973]",No
+Behavior,d′,".845 [.649, .933]",".942 [.847, .977]",No
+EEG,N2 (NoGo−Go),".236 [.023, .585]",".481 [.066, .809]",No
+EEG,P3 (NoGo−Go),".390 [.162, .597]",".658 [.368, .816]",No
+fMRI,preSMA (NoGo−Go),"≈0 [≈0, ≈0]","≈0 [≈0, ≈0]",Yes (100.0% bootstrap)
+fMRI,rIFG (NoGo−Go),"≈0 [≈0, .103]","≈0 [≈0, .256]",Yes (81.8% bootstrap)

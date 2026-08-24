@@ -1,0 +1,3 @@
+modality,measure,n_participants,n_runs,friedman_chi_squared,degrees_of_freedom,friedman_p_value,kendalls_w
+fMRI,preSMA_mean_effect_size,27,3,0.5185185185184764,2,0.7716229467154272,0.009602194787379193
+fMRI,rIFG_mean_effect_size,27,3,0.2962962962963047,2,0.862303356833255,0.005486968449931569

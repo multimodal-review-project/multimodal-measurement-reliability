@@ -1,0 +1,7 @@
+dataset,n_rows,n_columns,memory_mb
+behavior_participant,28,4,0.002475738525390625
+behavior_trials,48486,21,16.52828025817871
+eeg_participant,28,7,0.003116607666015625
+eeg_run_level,83,8,0.009624481201171875
+fmri_participant,28,3,0.002262115478515625
+fmri_run_level,84,65,0.1061410903930664

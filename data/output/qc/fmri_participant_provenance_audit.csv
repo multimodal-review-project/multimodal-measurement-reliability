@@ -1,0 +1,3 @@
+dataset,measure,participants_compared,maximum_absolute_difference,equality_required,analytical_source,prepared_table_role
+fMRI provenance,preSMA_effect_size,28,0.40017115160705535,False,reconstructed from included run-level estimates,provenance comparison only
+fMRI provenance,rIFG_effect_size,28,0.046957816696585886,False,reconstructed from included run-level estimates,provenance comparison only

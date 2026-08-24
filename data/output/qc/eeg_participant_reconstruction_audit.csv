@@ -1,0 +1,7 @@
+dataset,measure,participants_compared,maximum_absolute_difference,tolerance,failed_matches,passed
+EEG,N2_Go,28,1.603282309338995e-06,5e-06,0,True
+EEG,N2_NoGo,28,1.3668508742728216e-06,5e-06,0,True
+EEG,N2_NoGo_minus_Go,28,1.6735969561237216e-06,5e-06,0,True
+EEG,P3_Go,28,1.2896614822320901e-06,5e-06,0,True
+EEG,P3_NoGo,28,1.6609062644197996e-06,5e-06,0,True
+EEG,P3_NoGo_minus_Go,28,1.3159124493031443e-06,5e-06,0,True

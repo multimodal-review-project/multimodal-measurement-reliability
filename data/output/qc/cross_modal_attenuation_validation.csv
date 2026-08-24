@@ -1,0 +1,9 @@
+check,observed,expected,passed
+expected_number_of_pairs,16,16,True
+missing_reliability_x,0,0,True
+missing_reliability_y,0,0,True
+deterministic_attenuation_eligible_pairs,6,6,True
+boundary_reliability_pairs,10,10,True
+finite_disattenuated_estimates_for_eligible_pairs,6,6,True
+no_disattenuated_estimates_for_ineligible_pairs,0,0,True
+eligible_attenuation_factors_within_zero_and_one,6,6,True

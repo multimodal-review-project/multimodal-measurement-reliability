@@ -1,0 +1,8 @@
+check,observed,expected,passed
+expected_number_of_measures,7,7,True
+all_primary_measures_present,7,7,True
+shared_primary_reliability_method,7,7,True
+duplicate_measure_rows,0,0,True
+missing_average_reliability,0,0,True
+negative_reliability_estimates,0,0,True
+reliability_above_one,0,0,True

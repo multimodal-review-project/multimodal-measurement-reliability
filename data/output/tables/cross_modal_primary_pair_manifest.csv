@@ -1,0 +1,17 @@
+pair_order,pair_id,family,measure_x,measure_y,modality_x,modality_y,measure_x_label,measure_y_label,pair_label,multiplicity_family
+1,accuracy__N2_NoGo_minus_Go,Behavior × EEG,accuracy,N2_NoGo_minus_Go,Behavior,EEG,Accuracy,N2 NoGo − Go,Accuracy × N2 NoGo − Go,Primary cross-modal correlations
+2,accuracy__P3_NoGo_minus_Go,Behavior × EEG,accuracy,P3_NoGo_minus_Go,Behavior,EEG,Accuracy,P3 NoGo − Go,Accuracy × P3 NoGo − Go,Primary cross-modal correlations
+3,mean_go_rt__N2_NoGo_minus_Go,Behavior × EEG,mean_go_rt,N2_NoGo_minus_Go,Behavior,EEG,Mean Go reaction time,N2 NoGo − Go,Mean Go reaction time × N2 NoGo − Go,Primary cross-modal correlations
+4,mean_go_rt__P3_NoGo_minus_Go,Behavior × EEG,mean_go_rt,P3_NoGo_minus_Go,Behavior,EEG,Mean Go reaction time,P3 NoGo − Go,Mean Go reaction time × P3 NoGo − Go,Primary cross-modal correlations
+5,d_prime__N2_NoGo_minus_Go,Behavior × EEG,d_prime,N2_NoGo_minus_Go,Behavior,EEG,d′,N2 NoGo − Go,d′ × N2 NoGo − Go,Primary cross-modal correlations
+6,d_prime__P3_NoGo_minus_Go,Behavior × EEG,d_prime,P3_NoGo_minus_Go,Behavior,EEG,d′,P3 NoGo − Go,d′ × P3 NoGo − Go,Primary cross-modal correlations
+7,accuracy__preSMA_effect_size,Behavior × fMRI,accuracy,preSMA_effect_size,Behavior,fMRI,Accuracy,preSMA NoGo − Go,Accuracy × preSMA NoGo − Go,Primary cross-modal correlations
+8,accuracy__rIFG_effect_size,Behavior × fMRI,accuracy,rIFG_effect_size,Behavior,fMRI,Accuracy,rIFG NoGo − Go,Accuracy × rIFG NoGo − Go,Primary cross-modal correlations
+9,mean_go_rt__preSMA_effect_size,Behavior × fMRI,mean_go_rt,preSMA_effect_size,Behavior,fMRI,Mean Go reaction time,preSMA NoGo − Go,Mean Go reaction time × preSMA NoGo − Go,Primary cross-modal correlations
+10,mean_go_rt__rIFG_effect_size,Behavior × fMRI,mean_go_rt,rIFG_effect_size,Behavior,fMRI,Mean Go reaction time,rIFG NoGo − Go,Mean Go reaction time × rIFG NoGo − Go,Primary cross-modal correlations
+11,d_prime__preSMA_effect_size,Behavior × fMRI,d_prime,preSMA_effect_size,Behavior,fMRI,d′,preSMA NoGo − Go,d′ × preSMA NoGo − Go,Primary cross-modal correlations
+12,d_prime__rIFG_effect_size,Behavior × fMRI,d_prime,rIFG_effect_size,Behavior,fMRI,d′,rIFG NoGo − Go,d′ × rIFG NoGo − Go,Primary cross-modal correlations
+13,N2_NoGo_minus_Go__preSMA_effect_size,EEG × fMRI,N2_NoGo_minus_Go,preSMA_effect_size,EEG,fMRI,N2 NoGo − Go,preSMA NoGo − Go,N2 NoGo − Go × preSMA NoGo − Go,Primary cross-modal correlations
+14,N2_NoGo_minus_Go__rIFG_effect_size,EEG × fMRI,N2_NoGo_minus_Go,rIFG_effect_size,EEG,fMRI,N2 NoGo − Go,rIFG NoGo − Go,N2 NoGo − Go × rIFG NoGo − Go,Primary cross-modal correlations
+15,P3_NoGo_minus_Go__preSMA_effect_size,EEG × fMRI,P3_NoGo_minus_Go,preSMA_effect_size,EEG,fMRI,P3 NoGo − Go,preSMA NoGo − Go,P3 NoGo − Go × preSMA NoGo − Go,Primary cross-modal correlations
+16,P3_NoGo_minus_Go__rIFG_effect_size,EEG × fMRI,P3_NoGo_minus_Go,rIFG_effect_size,EEG,fMRI,P3 NoGo − Go,rIFG NoGo − Go,P3 NoGo − Go × rIFG NoGo − Go,Primary cross-modal correlations

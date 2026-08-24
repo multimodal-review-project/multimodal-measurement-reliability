@@ -1,0 +1,2 @@
+table,n_expected_columns,n_observed_columns,missing_columns,schema_passed
+overall_reliability_summary,11,11,,True

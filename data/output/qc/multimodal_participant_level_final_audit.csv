@@ -1,0 +1,7 @@
+check,observed,expected,passed
+participant_rows,28,28,True
+unique_participants,28,28,True
+common_subject_set,28,28,True
+duplicate_subjects,0,0,True
+missing_primary_values,0,0,True
+nonfinite_primary_values,0,0,True

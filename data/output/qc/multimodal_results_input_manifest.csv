@@ -1,0 +1,7 @@
+analytical_role,relative_path,exists,size_bytes
+behavior_run_level,data/input/beh_clean.csv,True,4580006
+behavior_participant_level,data/input/behavior_participant_run_averaged.csv,True,1819
+eeg_run_level,data/input/eeg_run_level_components.csv,True,12291
+eeg_participant_level,data/input/eeg_participant_summary.csv,True,4105
+fmri_run_level,data/input/fmri_run_level_roi.csv,True,75485
+fmri_participant_level,data/input/fmri_participant_summary.csv,True,1364

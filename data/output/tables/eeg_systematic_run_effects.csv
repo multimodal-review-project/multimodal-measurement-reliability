@@ -1,0 +1,3 @@
+modality,measure,n_participants,n_runs,numerator_df,denominator_df,f_value,p_value,partial_eta_squared
+EEG,N2_NoGo_minus_Go,27,3,2.0,52.0,0.22019396993520315,0.8031074286378079,0.008397877231102243
+EEG,P3_NoGo_minus_Go,27,3,2.0,52.0,1.637300332239345,0.2043718042946282,0.05924241197789526

@@ -1,0 +1,17 @@
+Family,Measure 1,Measure 2,Spearman ρ,95% bootstrap CI,p,BH-FDR p
+Behavior × EEG,Accuracy,N2 (NoGo−Go),−.076,"[−.480, .339]",.702,.937
+Behavior × EEG,Accuracy,P3 (NoGo−Go),.169,"[−.287, .600]",.391,.937
+Behavior × EEG,Mean Go RT,N2 (NoGo−Go),−.259,"[−.599, .124]",.182,.730
+Behavior × EEG,Mean Go RT,P3 (NoGo−Go),−.014,"[−.439, .406]",.945,.945
+Behavior × EEG,d′,N2 (NoGo−Go),−.284,"[−.632, .109]",.144,.730
+Behavior × EEG,d′,P3 (NoGo−Go),.045,"[−.385, .471]",.818,.945
+Behavior × fMRI,Accuracy,preSMA (NoGo−Go),−.343,"[−.650, .038]",.074,.590
+Behavior × fMRI,Accuracy,rIFG (NoGo−Go),−.193,"[−.511, .180]",.326,.937
+Behavior × fMRI,Mean Go RT,preSMA (NoGo−Go),−.043,"[−.413, .353]",.827,.945
+Behavior × fMRI,Mean Go RT,rIFG (NoGo−Go),−.082,"[−.459, .320]",.680,.937
+Behavior × fMRI,d′,preSMA (NoGo−Go),−.378,"[−.685, −.001]",.047,.590
+Behavior × fMRI,d′,rIFG (NoGo−Go),−.161,"[−.519, .249]",.412,.937
+EEG × fMRI,N2 (NoGo−Go),preSMA (NoGo−Go),.093,"[−.302, .470]",.640,.937
+EEG × fMRI,N2 (NoGo−Go),rIFG (NoGo−Go),−.103,"[−.503, .325]",.602,.937
+EEG × fMRI,P3 (NoGo−Go),preSMA (NoGo−Go),−.136,"[−.508, .305]",.491,.937
+EEG × fMRI,P3 (NoGo−Go),rIFG (NoGo−Go),−.017,"[−.399, .365]",.932,.945

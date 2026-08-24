@@ -1,0 +1,8 @@
+check,observed,expected,passed
+expected_number_of_pairs,16,16,True
+unique_pair_ids,16,16,True
+unique_unordered_pairs,16,16,True
+no_within_modality_pairs,0,0,True
+behavior_eeg_pair_count,6,6,True
+behavior_fmri_pair_count,6,6,True
+eeg_fmri_pair_count,4,4,True

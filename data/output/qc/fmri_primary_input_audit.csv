@@ -1,0 +1,7 @@
+check,observed,expected,passed
+total_roi_rows,166,166,True
+unique_participants,28,28,True
+primary_roi_rows,166,166,True
+roi_labels,"['preSMA', 'rIFG']","['preSMA', 'rIFG']",True
+duplicate_subject_run_roi_keys,0,0,True
+nonfinite_effect_sizes,0,0,True
